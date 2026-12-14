@@ -1,0 +1,8 @@
+# 类似 Spring Boot 的 application.yml，修改后重新运行程序即可生效。
+mysql:
+  host: 127.0.0.1       # 本机 MySQL 服务
+  port: 3306            # 端口号
+  username: root        # 登录账号
+  password: ""          # 留空时首次在终端输入，登录成功后由系统记住。此文件会提交到 GitHub。
+  database: homework03  # 第三次作业使用的数据库
+  charset: utf8mb4      # 支持中文和表情
